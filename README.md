@@ -6,6 +6,14 @@
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
+> [!IMPORTANT]
+> **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
+> - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
+> - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/batteryDrainTest/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
+> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+>
+> Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
 A terminal-based battery drain testing and monitoring tool built in Rust. It
 intentionally drains a laptop battery by pinning every CPU core while showing
 a live TUI of battery percentage, drain rate, CPU/memory usage, and
@@ -46,8 +54,8 @@ This project is licensed under the [GNU General Public License v3](LICENSE).
 
 ## Contributing
 
-Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for local
-setup, the validation suite, and the pull request process.
+Bug reports, feature ideas in Discussions, and bug-fix PRs for confirmed issues
+are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
 ## Security
 
