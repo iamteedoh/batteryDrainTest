@@ -405,7 +405,7 @@ This approach provides stable readings because:
 
 ## License
 
-This project is licensed under the [GNU General Public License v3](../LICENSE).
+This project is licensed under the [GNU Affero General Public License v3](../LICENSE).
 
 ## Contributing
 
